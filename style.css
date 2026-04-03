@@ -1,0 +1,101 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+  color: #e2e8f0;
+}
+
+/* TOPO */
+header {
+  background: linear-gradient(135deg, #020617, #1e3a8a);
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+header h1 {
+  margin: 0 0 15px 0;
+  color: #60a5fa;
+}
+
+.form,
+.filtros {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+input,
+select {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  background: #0f172a;
+  color: white;
+  border: 1px solid #334155;
+}
+
+input::placeholder {
+  color: #94a3b8;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* MURAL */
+main {
+  padding: 20px;
+}
+
+#mural {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+/* CARD */
+.card {
+  background: #020617;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #1e293b;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+}
+
+.card h3 {
+  margin: 0 0 10px 0;
+  color: #e2e8f0;
+}
+
+.card small {
+  color: #60a5fa;
+}
+
+.card .acoes {
+  margin-top: 10px;
+  display: flex;
+  gap: 5px;
+}
+
+.card button {
+  flex: 1;
+  background: #2563eb;
+}
+
+.card button.delete {
+  background: #dc2626;
+}
+
+.card button:hover {
+  opacity: 0.9;
+}

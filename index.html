@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>MindFlow</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>🧠 MindFlow</h1>
+      <h2>Organize sua mente!</h2>
+
+      <div class="form">
+        <input type="text" id="inputTarefa" placeholder="Digite uma tarefa" />
+
+        <select id="categoria">
+          <option value="Estudos">📚 Estudos</option>
+          <option value="Trabalho">💼 Trabalho</option>
+          <option value="Saúde">🏃 Saúde</option>
+          <option value="Casa">🏠 Casa</option>
+        </select>
+
+        <button onclick="adicionarTarefa()">Adicionar</button>
+      </div>
+
+      <div class="filtros">
+        <input
+          type="text"
+          id="busca"
+          placeholder="🔍 Buscar..."
+          oninput="renderizarTarefas()"
+        />
+
+        <select id="filtroCategoria" onchange="renderizarTarefas()">
+          <option value="todas">Todas</option>
+          <option value="Estudos">Estudos</option>
+          <option value="Trabalho">Trabalho</option>
+          <option value="Saúde">Saúde</option>
+          <option value="Casa">Casa</option>
+        </select>
+      </div>
+    </header>
+
+    <main>
+      <div id="mural"></div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
